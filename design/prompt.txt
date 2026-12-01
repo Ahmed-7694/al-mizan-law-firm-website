@@ -1,0 +1,1 @@
+Build a responsive, SEO-ready bilingual (AR/EN) law firm website for "الميزان للمحاماة والاستشارات القانونية" with full RTL/LTR support, practice areas, legal insights/blog, and consultation form. You can hotlink images from the html
